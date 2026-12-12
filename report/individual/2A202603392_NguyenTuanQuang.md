@@ -142,6 +142,12 @@ Với cùng 58 lần đổi quyền, trộn lệnh trong 10 bước làm đỉnh
 
 ## Ghi nhận hỗ trợ
 
-Đã dùng OpenAI Codex để đọc đề và quy định, viết mã cho 10 TODO và 3 phần bonus, soạn và ghi dự đoán, chạy thử nghiệm, đối chiếu JSON với CSV và soạn báo cáo. Tài liệu sử dụng gồm [hướng dẫn AV](../../src/av/README.md), [rubric](../../src/av/RUBRIC.md), [mẫu báo cáo](AV-template.md), đặc tả hàm, test và mã mô phỏng có sẵn trong repo.
+**Đóng góp cá nhân.** Tôi chọn nhánh AV và tự làm phần lớn bài lab trong quá trình thực hành. Tôi chọn thực hiện cả ba phần mở rộng về giảm tốc trong làn, gắn nhãn trước takeover và làm mượt lệnh khi đổi quyền.
+
+**Công cụ hỗ trợ.** Tôi dùng OpenAI Codex để chạy thí nghiệm, kiểm tra khả năng tái lập và viết bản nháp báo cáo. Với phiên bản trong repo này, Codex cũng hỗ trợ viết mã cho 10 TODO và 3 phần bonus, soạn và ghi bốn dự đoán trước khi chạy, rồi đối chiếu số liệu giữa JSON và CSV.
+
+**Tài liệu tham khảo.** [Hướng dẫn AV](../../src/av/README.md), [rubric](../../src/av/RUBRIC.md), [mẫu báo cáo](AV-template.md), đặc tả hàm, các bài kiểm thử và mã mô phỏng do ban tổ chức cung cấp.
+
+## Tái lập kết quả
 
 Từ `src/av/`, sau bốn lệnh `predict`, lệnh `python run_all.py all --mssv 2A202603392 --fallback --bonus` sinh kết quả một lần cho mỗi phần. Lệnh `python verify.py --rerun` chạy lại để kiểm tra khả năng tái lập, giữ nguyên cấu hình và dữ liệu nộp.
